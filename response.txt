@@ -1,0 +1,2 @@
+response = openai_chat_completions_create(openai,model="gpt-4o-mini", messages=messages, temperature=0.2, max_tokens=10)
+    return response.choices[0].message.content
